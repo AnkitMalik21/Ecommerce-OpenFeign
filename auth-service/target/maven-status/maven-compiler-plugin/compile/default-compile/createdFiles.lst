@@ -1,0 +1,12 @@
+com\shopsync\authservice\dto\RegisterRequest.class
+com\shopsync\authservice\repository\UserRepository.class
+com\shopsync\authservice\dto\AuthResponse.class
+com\shopsync\authservice\dto\LoginRequest.class
+com\shopsync\authservice\entity\User$UserBuilder.class
+com\shopsync\authservice\config\SecurityConfig.class
+com\shopsync\authservice\util\JwtUtil.class
+com\shopsync\authservice\AuthServiceApplication.class
+com\shopsync\authservice\controller\AuthController.class
+com\shopsync\authservice\service\AuthService.class
+com\shopsync\authservice\entity\User.class
+com\shopsync\authservice\DbInit.class

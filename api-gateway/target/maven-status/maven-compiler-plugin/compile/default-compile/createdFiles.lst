@@ -1,0 +1,4 @@
+com\shopsync\apigateway\config\GatewayConfig.class
+com\shopsync\apigateway\ApiGatewayApplication.class
+com\shopsync\apigateway\filter\JwtAuthenticationFilter.class
+com\shopsync\apigateway\util\JwtUtil.class

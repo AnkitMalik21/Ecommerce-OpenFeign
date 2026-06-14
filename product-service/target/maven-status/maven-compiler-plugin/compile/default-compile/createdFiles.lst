@@ -1,0 +1,8 @@
+com\shopsync\productservice\repository\ProductRepository.class
+com\shopsync\productservice\controller\ProductController.class
+com\shopsync\productservice\config\SecurityConfig.class
+com\shopsync\productservice\entity\Product$ProductBuilder.class
+com\shopsync\productservice\ProductServiceApplication.class
+com\shopsync\productservice\security\SecurityContextFilter.class
+com\shopsync\productservice\service\ProductService.class
+com\shopsync\productservice\entity\Product.class
